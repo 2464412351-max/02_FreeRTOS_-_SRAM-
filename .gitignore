@@ -1,0 +1,51 @@
+# Keil 编译输出目录
+**/Objects/
+**/Listings/
+**/RTE/
+**/DebugConfig/
+
+# Keil 用户配置文件（个人设置，不共享）
+*.uvguix.*
+*.uvoptx
+*.ini
+*.dbgconf
+
+# 调试/日志文件
+*.scvd
+*.htm
+*.dep
+*.lnp
+*.map
+*.log
+
+# 编译中间文件
+*.o
+*.obj
+*.d
+*.crf
+*.sct
+
+# 固件文件（编译生成）
+*.axf
+*.elf
+*.hex
+*.bin
+
+# PDF 文件（版权/教程文档）
+*.pdf
+
+# IDE / 编辑器
+.vscode/
+.vs/
+.idea/
+*.swp
+*~
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 备份文件
+*.bak
+*.backup
